@@ -1,0 +1,33 @@
+.parent{
+    display: flex;
+    background-color:lightcoral;
+    border-radius: 30px;
+}
+.tl{
+    height: 123px;
+    width: 115px;
+}
+.sub{
+    display: flex;
+    margin-left: 500px;
+}
+.t{
+    margin: 25px;
+}
+body{
+    background-color:greenyellow;
+}
+.c{
+    text-align: center;
+}
+.b{
+    text-align: center;
+    justify-content: center;
+    margin: 100px;
+}
+.d{  
+    display:flex;
+    justify-content: space-between;
+    margin-left: 200px;
+    margin-right: 200px;
+}
